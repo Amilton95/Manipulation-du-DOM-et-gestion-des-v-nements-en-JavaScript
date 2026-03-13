@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <title>Tirage au sort</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 600px;
+            margin: 60px auto;
+            background: #fdf0ff;
+        }
+        h1 { color: #7b1fa2; }
+        button {
+            padding: 8px 16px;
+            background: #7b1fa2;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+        #aleatoire {
+            font-weight: bold;
+            color: #7b1fa2;
+            font-size: 1.2rem;
+        }
+        #affichage { color: #999; }
+    </style>
+</head>
+<body>
+    <h1>Tirage au sort</h1>
+    <button type="button" onclick="tirage()">Lancer le tirage</button>
+    <p id="affichage"></p>
+    <p id="aleatoire"></p>
+
+    <script src="./js/tirage-au-sort.js"></script>
+</body>
+</html>

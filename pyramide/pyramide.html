@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Pyramide</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 600px;
+            margin: 60px auto;
+            background: #f0fff4;
+        }
+        h1 { color: #2e7d32; }
+        input[type="text"] {
+            padding: 8px;
+            font-size: 1rem;
+            border: 2px solid #2e7d32;
+            border-radius: 6px;
+            width: 60px;
+        }
+        input[type="button"] {
+            padding: 8px 16px;
+            background: #2e7d32;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+        #pyramide pre {
+            font-size: 1.3rem;
+            color: #2e7d32;
+            line-height: 1.4;
+        }
+    </style>
+</head>
+<body>
+    <h1>Pyramide</h1>
+    <form action="">
+        <label for="ligne-pyramide">Nombre de lignes : </label>
+        <input type="text" name="ligne" id="ligne-pyramide">
+        <input type="button" value="Afficher" onclick="construirePyramide()">
+    </form>
+    <p id="pyramide"></p>
+
+    <script src="./js/pyramide.js"></script>
+</body>
+</html>
